@@ -21,12 +21,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="320.71582316554685" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="320.71582316554685" y="0" width="90.94288345901877" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="411.6587066245656" y="0" width="18.634597104370094" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="430.2933037289357" y="0" width="15.970989763257888" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="446.2642934921936" y="0" width="9.000935660565572" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.26522915275916" y="0" width="4.7347708472408" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="349.8825695786289" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="349.8825695786289" y="0" width="76.2828683924241" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="426.165437971053" y="0" width="13.90125399678174" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="440.06669196783474" y="0" width="13.628793640417511" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="453.6954856082523" y="0" width="6.304514391747752" height="8" fill="#3572A5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,20 +37,20 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>8.79 MB</div>
-                                <div>69.72%</div>
+                                <div>13.6 MB</div>
+                                <div>76.06%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#663399" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                HTML
+                                CSS
                             </div>
                             <small>
-                                <div>510 kB</div>
-                                <div>4.05%</div>
+                                <div>543 kB</div>
+                                <div>3.02%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +62,7 @@
                             </div>
                             <small>
                                 <div>246 kB</div>
-                                <div>1.96%</div>
+                                <div>1.37%</div>
                             </small>
                         </div>
                     </section>
@@ -76,32 +75,20 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>2.49 MB</div>
-                                <div>19.77%</div>
+                                <div>2.98 MB</div>
+                                <div>16.58%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#663399" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                CSS
+                                HTML
                             </div>
                             <small>
-                                <div>437 kB</div>
-                                <div>3.47%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#7355dd" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                C#
-                            </div>
-                            <small>
-                                <div>129 kB</div>
-                                <div>1.03%</div>
+                                <div>533 kB</div>
+                                <div>2.96%</div>
                             </small>
                         </div>
                     </section>
